@@ -8,9 +8,9 @@ public class EmployeesReturnerServiceImpl implements EmployeesReturnerService {
 
     @Override
     public Employee[] getEmployees(){
-        Employee tiago = new Employee("Tiago", 1000, "Av St Antonio");
-        Employee daniel = new Employee("Daniel", 1200, "Av St Antonio");
-        Employee joao = new Employee("João", 1500, "Av St Antonio");
+        Employee tiago = new Employee("Tiago", 1000, "Av S.João");
+        Employee daniel = new Employee("Daniel", 1200, "Av dos Quintais");
+        Employee joao = new Employee("João", 1500, "Rua Manuel 3º");
 
         return new Employee[]{tiago, daniel, joao};
     }
@@ -30,3 +30,4 @@ public class EmployeesReturnerServiceImpl implements EmployeesReturnerService {
 
 
 }
+
